@@ -369,3 +369,18 @@
     margin-top: 0.5rem;
     border-top: 1px solid var(--border-strong);
 }
+
+/* Links inside posts: deep blue with one solid, unbroken line. */
+.post a {
+    color: var(--accent-blue);
+    text-decoration: underline;
+    text-decoration-color: var(--accent-blue);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+    text-decoration-skip-ink: none;
+}
+
+.post a:hover {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+}
