@@ -1,12 +1,13 @@
 ---
 title: Saved, Maria Johnson
 date: '2025-09-27T06:37:33-04:00'
-categories:
-- Short Story
-tags:
-- Maria Johnson
-- Writer
-- Shared Story
+# Link only: kept out of the blog list, search, category and tag pages,
+# the feed and the sitemap, and search engines are asked not to index it.
+build:
+  list: never
+sitemap:
+  disable: true
+noindex: true
 ---
 
 ### Saved
