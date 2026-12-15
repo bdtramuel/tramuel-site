@@ -9,9 +9,9 @@ tags:
 - Silence
 - Incense
 - Lunch
-thumbnail: tuesday-afternoon.jpg
+thumbnail: selfie-pexels.jpg
 images:
-- tuesday-afternoon.jpg
+- selfie-pexels.jpg
 description: Home for lunch. The patio door is open, screen down. It rained yesterday and last night. It isn't cold, but there's a nice chill in the air.
 ---
 
