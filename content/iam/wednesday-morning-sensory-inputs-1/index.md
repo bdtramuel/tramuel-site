@@ -12,9 +12,9 @@ tags:
 - Noticing
 - Summer
 description: Altitude Some evenings I step out of myself for a minute. Not far. Just high enough to see the whole thing at once. From up there it looks almost simple. A man at a stove, stirring down tomatoes somebody else grew and let him pick. A man on a bike before the sun commits to anything. A man at a desk…
-thumbnail: Home_1907.webp
+thumbnail: altitude.webp
 images:
-- Home_1907.webp
+- altitude.webp
 ---
 
 Altitude

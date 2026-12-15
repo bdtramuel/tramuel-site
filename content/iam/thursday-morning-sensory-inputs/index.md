@@ -7,7 +7,6 @@ tags:
 - Sensory Inputs
 - Sensory
 - MindGames Perfume
-- Museum Tower
 - Mint Museum
 - Atrium
 - Entrance
