@@ -62,8 +62,8 @@
 .home-cover-mark {
     position: absolute;
     top: 5%;
-    right: 5%;
-    width: 20%;
+    right: 4.667%;  /* the image is 488 wide: 8px of room past the frame so the L isn't clipped */
+    width: 20.333%;
     height: auto;
     pointer-events: none;
 }
