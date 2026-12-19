@@ -19,3 +19,5 @@ Sensory Inputs is what I noticed on a given day. More About Nothing, Yet Everyth
 
 I don't write for circumstances, but solace from them.
 
+<img class="about-signature" src="signature.png" width="720" height="111" alt="O. B. TramueL">
+

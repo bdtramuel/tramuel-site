@@ -33,6 +33,9 @@
               "sizes" "(min-width: 760px) clamp(240px, 27vw, 340px), 100vw"
               "loading" "eager"
             ) }}
+            {{- with resources.Get "images/b-mark.png" }}{{ $mark := . | fingerprint }}
+            <img class="home-cover-mark" src="{{ $mark.RelPermalink }}" width="{{ $mark.Width }}" height="{{ $mark.Height }}" alt="" aria-hidden="true">
+            {{- end }}
           </div>
           {{- end }}
           {{- end }}

@@ -58,6 +58,25 @@
     filter: none;
 }
 
+/* The B mark in the cover's top-right corner, on the plain stretch of pavement. */
+.home-cover-mark {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    width: 20%;
+    height: auto;
+    pointer-events: none;
+}
+
+/* The signature at the end of the About page. */
+.post img.about-signature {
+    display: block;
+    width: 240px;
+    max-width: 60%;
+    height: auto;
+    margin: 1.25rem 0 0;
+}
+
 /* Blog archive, grouped by date like Apple Notes. */
 .archive-main > .list-header {
     margin-bottom: 0.5rem;
