@@ -5,7 +5,7 @@ aliases:
 displayInList: false
 ---
 
-{{< smallimg src="about.jpg" alt="Brian TramueL" width="300px" smartfloat="right" >}}
+{{< smallimg src="about.jpg" alt="Brian TramueL" width="300px" smartfloat="right" mark="light" >}}
 
 The first version of this page said I was always interesting and usually funny. I'd settle for usually on both. The part about being nit-picky held up.
 

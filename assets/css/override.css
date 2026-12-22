@@ -68,6 +68,45 @@
     pointer-events: none;
 }
 
+/* A photo with the B mark laid over its bottom-right corner (smallimg mark="light"
+   or mark="dark"). The corner file has the gap built in, so it sits flush. */
+.marked-pic {
+    position: relative;
+    display: block;
+    max-width: 100%;
+    margin: 1.5em auto;  /* centered on phones, like the plain photos */
+}
+
+.marked-pic > .small-pic {
+    margin: 0;
+}
+
+.marked-pic .small-img {
+    display: block;
+    width: 100%;
+}
+
+.marked-pic .photo-mark {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 20.8%;
+    height: auto;
+    pointer-events: none;
+}
+
+@media (min-width: 760px) {
+    .marked-pic.smartfloat-right {
+        float: right;
+        margin: 0 0 1.5em 1.5em;
+    }
+
+    .marked-pic.smartfloat-left {
+        float: left;
+        margin: 0 1.5em 1.5em 0;
+    }
+}
+
 /* The signature at the end of the About page. */
 .post img.about-signature {
     display: block;

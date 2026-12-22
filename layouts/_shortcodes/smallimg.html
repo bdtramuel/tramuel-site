@@ -1,0 +1,66 @@
+{{- /* The theme's smallimg, plus an optional mark="light" or mark="dark" that lays
+       the B mark over the photo's bottom-right corner as its own layer, the same
+       size and spacing as the Watermark shortcut (20.8% of the photo's width,
+       gap built into the corner file). The photo itself is left untouched. */ -}}
+{{- $src := .Get "src" -}}
+{{- $mark := .Get "mark" -}}
+{{- $displayWidth := 711 -}}
+{{- with .Get "width" -}}
+  {{- $displayWidth = int (trim . "px") -}}
+{{- end -}}
+{{- $class := "small-img" -}}
+{{- $pictureClass := "small-pic" -}}
+{{- $floatClass := "" -}}
+{{- with .Get "smartfloat" -}}
+  {{- if or (eq . "left") (eq . "right") -}}
+    {{- $floatClass = printf "smartfloat-%s" . -}}
+  {{- end -}}
+{{- end -}}
+{{- if and $floatClass (not $mark) -}}
+  {{- $pictureClass = printf "%s %s" $pictureClass $floatClass -}}
+{{- end -}}
+{{- if eq (.Get "clear") "true" -}}
+  {{- $pictureClass = printf "%s clear" $pictureClass -}}
+{{- end -}}
+{{- $style := "" -}}
+{{- $sizes := "(min-width: 711px) 711px, 100vw" -}}
+{{- with .Get "width" -}}
+  {{- $style = printf "width: %s;" . -}}
+  {{- $sizes = . -}}
+{{- end -}}
+{{- with $.Page.Resources.GetMatch $src -}}
+  {{- $image := . -}}
+  {{- $markImage := "" -}}
+  {{- with $mark -}}
+    {{- with resources.Get (printf "images/b-mark-%s-corner.png" .) -}}
+      {{- $markImage = . | fingerprint -}}
+    {{- else -}}
+      {{- errorf "The smallimg shortcode has no mark called %q (use light or dark) in %q" $mark $.Page.File.Path -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if $markImage -}}
+  <span class="marked-pic{{ with $floatClass }} {{ . }}{{ end }}"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}>
+  {{- partial "responsive-image.html" (dict
+    "image" $image
+    "pictureClass" $pictureClass
+    "class" $class
+    "alt" ($.Get "alt")
+    "widths" (slice $displayWidth (mul $displayWidth 2) (mul $displayWidth 3))
+    "sizes" $sizes
+  ) -}}
+  <img class="photo-mark" src="{{ $markImage.RelPermalink }}" width="{{ $markImage.Width }}" height="{{ $markImage.Height }}" alt="" aria-hidden="true">
+  </span>
+  {{- else -}}
+  {{- partial "responsive-image.html" (dict
+    "image" $image
+    "pictureClass" $pictureClass
+    "class" $class
+    "alt" ($.Get "alt")
+    "style" $style
+    "widths" (slice $displayWidth (mul $displayWidth 2) (mul $displayWidth 3))
+    "sizes" $sizes
+  ) -}}
+  {{- end -}}
+{{- else -}}
+  {{- errorf "The smallimg shortcode could not find page resource %q in %q" $src $.Page.File.Path -}}
+{{- end -}}
