@@ -12,6 +12,9 @@ description: 'Vespertine means "of the evening." December is the year''s evening
 thumbnail: vespertine.jpg
 images:
 - vespertine.jpg
+# Shows as one line under the home page cover until this date. Remove both lines to take it down early.
+featuredlabel: Through the new year
+featureduntil: '2027-01-06T00:00:00-05:00'
 ---
 
 *Personal year-end reflection · 2026*

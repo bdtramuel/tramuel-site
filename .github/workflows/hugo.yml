@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Rebuild just after midnight Eastern on January 6, so the featured line comes down by itself.
+  schedule:
+    - cron: '10 5 6 1 *'
 
 permissions:
   contents: read

@@ -42,6 +42,14 @@
         </div>
       </header>
       {{- end }}
+      {{- /* One featured post, as a line of text. Set featuredlabel and featureduntil on the post. */ -}}
+      {{- if eq $paginator.PageNumber 1 }}
+      {{- range first 1 (where .Site.RegularPages "Params.featureduntil" "!=" nil) }}
+      {{- if now.Before (time.AsTime .Params.featureduntil) }}
+      <p class="home-featured side-padding"><span>{{ .Params.featuredlabel | default "Featured" }}:</span> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+      {{- end }}
+      {{- end }}
+      {{- end }}
       {{ with .Content -}}
       <section class="list-header-content side-padding">
         {{ . }}

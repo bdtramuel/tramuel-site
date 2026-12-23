@@ -442,3 +442,16 @@
     color: var(--accent);
     text-decoration-color: var(--accent);
 }
+
+/* The featured post line under the home page cover. */
+.home-featured {
+    margin: 0 0 clamp(1.5rem, 3vw, 2.25rem);
+    color: var(--muted);
+}
+
+.home-featured a {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+}
