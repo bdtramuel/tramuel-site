@@ -1,6 +1,6 @@
 ---
 title: Fifteen Minutes
-date: '2026-12-31T11:30:00-05:00'
+date: '2026-12-31T10:45:00-05:00'
 categories:
 - Essay
 tags:
